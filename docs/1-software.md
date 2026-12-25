@@ -1,44 +1,44 @@
-# सॉफ्टवेयर और टूल
+# Software and tools
 
-सब कुछ मुफ़्त में चलता है। सिर्फ़ Claude का प्लान चाहिए।
+Everything here is free to use. The only paid part is the Claude plan. Remotion needs a license for larger companies.
 
-## सॉफ्टवेयर
+## Software
 
-| नाम | काम |
+| Name | What it does |
 | --- | --- |
-| **Claude (Code टैब)** | सारा काम यही करता है: कहानी, स्क्रिप्ट, एडिटिंग, रेंडर, जाँच |
-| **FFmpeg** (Gyan full build) | काटना, जोड़ना, ऑडियो मिक्स, एक्सपोर्ट, और बोली को टेक्स्ट में बदलना |
-| **Remotion** | कार्टून एनिमेशन, चमकता टेक्स्ट, गाने के बोल |
-| **HyperFrames** | Shorts के पैनल, कैप्शन, स्टिकर, ग्राफ़िक्स |
-| **Whisper मॉडल** | हिंदी और अंग्रेज़ी ट्रांसक्रिप्ट, शब्द-शब्द की टाइमिंग |
-| **edge-tts** | मुफ़्त हिंदी AI आवाज़ |
-| **Python और Node.js** | ऊपर वाले टूल इन्हीं पर चलते हैं |
-| **Google Chrome** | Remotion इसी से फ़्रेम बनाता है |
-| **Blender और Mixamo** | सिर्फ़ 3D वीडियो के लिए |
+| **Claude (Code tab)** | Does the work: story, script, editing, rendering, checking |
+| **FFmpeg** (Gyan full build) | Cutting, joining, audio mixing, export, and speech to text |
+| **Remotion** | Cartoon animation, shining text, song lyrics |
+| **HyperFrames** | Panels, captions, stickers and graphics for Shorts |
+| **Whisper models** | Hindi and English transcripts with word-by-word timing |
+| **edge-tts** | Free Hindi AI voices |
+| **Python and Node.js** | The tools above run on them |
+| **Google Chrome** | Remotion renders frames with it |
+| **Blender and Mixamo** | Only for 3D videos |
 
-Adobe Animate भी आज़माया था। काम धीमा था और लुक वही रहा, इसलिए छोड़ दिया।
+Adobe Animate was tried too. It was slow and the look didn't improve, so it was dropped.
 
-## `tools/` के अपने टूल
+## Own tools in `tools/`
 
-| टूल | काम |
+| Tool | What it does |
 | --- | --- |
-| `transcribe.py` | बोली से टेक्स्ट और सबटाइटल |
-| `autocut.py` | चुप्पी, "अं-उँ" और खराब टेक हटाना |
-| `greenscreen.py` | हरे पर्दे की जगह बैकग्राउंड लगाना |
-| `audio_polish.py` | आवाज़ साफ़ करना, लाउडनेस -14 LUFS करना |
-| `audio_search.py` | मुफ़्त म्यूज़िक और साउंड ढूँढना |
-| `broll_search.py` | मुफ़्त स्टॉक वीडियो ढूँढना |
-| `build_short.py` | खड़ा (9:16) Short बनाना |
-| `make_clips.py` | लंबी वीडियो से छोटे क्लिप काटना |
-| `export.py` | फ़ाइनल फ़ाइल सही नाम और वर्ज़न से सेव करना |
-| `qc_check.py` | फ़ाइनल वीडियो की जाँच |
-| `publish_pack.py` | कवर, क्रेडिट और पोस्ट का टेक्स्ट |
-| `polyhaven_get.py` | 3D के मुफ़्त मॉडल और टेक्सचर |
+| `transcribe.py` | Speech to text and subtitles |
+| `autocut.py` | Removes silences, filler sounds and bad takes |
+| `greenscreen.py` | Replaces a green screen with a background |
+| `audio_polish.py` | Cleans the voice and sets loudness to -14 LUFS |
+| `audio_search.py` | Finds free music and sounds |
+| `broll_search.py` | Finds free stock video |
+| `build_short.py` | Builds a vertical (9:16) Short |
+| `make_clips.py` | Cuts short clips from a long video |
+| `export.py` | Saves the final file with the right name and version |
+| `qc_check.py` | Checks the final video |
+| `publish_pack.py` | Makes the cover, credits and post text |
+| `polyhaven_get.py` | Downloads free 3D models and textures |
 
-## हर वीडियो का क्रम
+## The order for every video
 
-1. `projects/` में तारीख के साथ नया फ़ोल्डर बनता है। असली फ़ुटेज को कोई नहीं छेड़ता।
-2. फ़ालतू हिस्से काटना, फिर आवाज़ साफ़ करना।
-3. एडिट करना: पैनल, कैप्शन, म्यूज़िक, साउंड।
-4. पहले छोटा प्रीव्यू, फिर आपकी "हाँ" के बाद पूरा रेंडर।
-5. एक्सपोर्ट, जाँच, फिर कवर और पोस्ट का टेक्स्ट।
+1. A new dated folder is made in `projects/`. The original footage is never changed.
+2. Cut the unwanted parts, then clean the voice.
+3. Edit: panels, captions, music, sounds.
+4. Show a short preview first. Render the full video after a "yes".
+5. Export, check, then make the cover and post text.

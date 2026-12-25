@@ -34,12 +34,12 @@ Working files: `story-kit/`. Copy that folder to `projects/YYYY-MM-DD-name/` for
 - Start: fade from black 0.5 s. End: fade to black 1 s.
 
 ## 5. Captions
-- Full phrase at a time, split at । ! ? , into chunks of 46 characters or less, timed by character share of the voice clip.
+- Full phrase at a time, split at the danda (Hindi full stop) and at ! ? , into chunks of 46 characters or less, timed by character share of the voice clip.
 - Pop in: 92 to 100 percent scale in 110 ms, 60 ms fades.
 - Speaker name 40 px above the line in the character's colour; narrator has no name.
 - Never over faces: bottom margin 58 px; faces are kept in the upper-middle band by the framing rule.
 - Title card: 150 px yellow (#FFD200) with dark red outline, scale bounce 30 -> 115 -> 100 percent; tagline in an orange box.
-- Moral card at the end: "आज की सीख" in big yellow, then "लाइक • शेयर • सब्सक्राइब".
+- Moral card at the end: a big yellow heading ("Today's lesson" in the story's language), then the Like, Subscribe, Share end card.
 
 ## 6. Overlays and graphics
 - Reference: channel logo top-left and top-right on every frame, watermark bottom-left. Use the user's own brand logo there only if `brand-kit/` has one.
@@ -62,7 +62,7 @@ Working files: `story-kit/`. Copy that folder to `projects/YYYY-MM-DD-name/` for
 - First cut at 4.2 s into the first story shot.
 
 ## 10. Ending
-- Moral spoken by the narrator over a calm sunset scene, big "आज की सीख" card, then the like/share/subscribe line, 2 s hold, fade to black.
+- Moral spoken by the narrator over a calm sunset scene, big moral card, then the like/share/subscribe line, 2 s hold, fade to black.
 
 ## 11. Step by step recipe for a new episode
 1. Write `script/story.json`: title, voices, 6 sections, scenes with lines (`who`, `focus`, `text`) and `ambience`.
@@ -117,4 +117,4 @@ Use `scripts/rig_cut2.py` (not `rig_cut.py`) with the joints of every rig writte
 - For a long story make every image first, then finish only the first 2 minutes, show it, and build the rest after approval.
 - Listeners only breathe. Only the speaker moves. Each arm moves as one piece.
 - Check hands at the peak of every gesture and during walks, at full size.
-- Full list of mistakes to avoid: `docs/4-kahani-video.md`.
+- Full list of mistakes to avoid: `docs/4-story-video.md`.

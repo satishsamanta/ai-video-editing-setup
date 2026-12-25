@@ -1,19 +1,19 @@
-# इमेज कहाँ से और कैसे बनवाएँ
+# Where and how to generate images
 
-| कहाँ से | कब इस्तेमाल करें | ध्यान दें |
+| Source | When to use it | Notes |
 | --- | --- | --- |
-| **Meta AI** (meta.ai) | सबसे पहले यही। कैरेक्टर, बैकग्राउंड, प्रॉप, सब | एक साथ बहुत इमेज बनती हैं। चेहरा और स्टाइल अच्छा रखता है, पर शरीर की जगह थोड़ी खिसक सकती है |
-| **Gemini** (gemini.google.com) | जब Meta AI की लिमिट हो जाए | कैरेक्टर की पुरानी इमेज साथ में लगाएँ |
-| **Bing Image Creator** (bing.com/images/create) | बैकग्राउंड, प्रॉप, क्लोज़-अप | एक बार में एक प्रॉम्प्ट। पुरानी इमेज नहीं लगती, इसलिए कैरेक्टर के लिए नहीं |
-| **Codex** (ChatGPT) | मुश्किल पोज़, जहाँ शरीर ठीक उसी जगह चाहिए | लिमिट जल्दी खत्म होती है। Claude पहले पूछेगा |
+| **Meta AI** (meta.ai) | First choice for everything: characters, backgrounds, props | Makes many images at once. Keeps the face and style well, but the body can shift a little |
+| **Gemini** (gemini.google.com) | When Meta AI hits its limit | Attach the character's earlier image |
+| **Bing Image Creator** (bing.com/images/create) | Backgrounds, props, close-ups | One prompt at a time. Takes no reference image, so not for characters |
+| **Codex** (ChatGPT) | Hard poses where the body must stay in exactly the same place | Its limit runs out quickly. Claude asks first |
 
-वेबसाइट आपके ब्राउज़र में खुलती हैं और Claude उन्हें "Claude in Chrome" एक्सटेंशन से चलाता है। लॉग इन आप खुद करते हैं।
+The sites open in your browser, and Claude works them through the "Claude in Chrome" extension. You do the sign-in yourself.
 
-हर साइट की शर्तें खुद देख लें कि इमेज कमाई वाले वीडियो में लगा सकते हैं या नहीं।
+Check each site's terms on using the images in videos that earn money.
 
-## Meta AI से एक साथ बहुत इमेज
+## Many images at once with Meta AI
 
-एक-एक इमेज मत बनवाइए। Claude एक `.md` फ़ाइल में सारे प्रॉम्प्ट लिखता है, उसे रेफ़रेंस इमेज के साथ अपलोड करता है और सब इमेज एक ZIP में माँगता है। 10 इमेज करीब 3 मिनट में आ जाती हैं। करीब 10 इमेज का एक बैच अच्छा चलता है।
+Don't make images one by one. Claude writes all the prompts in one `.md` file, uploads it with the reference images, and asks for everything as one ZIP. Ten images take about 3 minutes, and about ten per batch works well.
 
 ```markdown
 # Image batch
@@ -35,28 +35,28 @@ Refs: sheet_boy.png
 (background prompt)
 ```
 
-हरे पेड़ या सफ़ेद चीज़ काटनी हो तो सफ़ेद की जगह `flat solid MAGENTA background (#FF00FF)` माँगिए।
+If you need to cut out something white or with fine edges, ask for a `flat solid MAGENTA background (#FF00FF)` instead of white.
 
-## कहानी के लिए कौन-कौन सी इमेज चाहिए
+## Images a story needs
 
-1. **कैरेक्टर शीट:** एक ही कैरेक्टर सामने से, तिरछा और बगल से। चेहरा और कपड़े इसी से तय होते हैं।
-2. **रिग पोज़:** तिरछा खड़ा कैरेक्टर, हाथ शरीर से 20 डिग्री दूर, पैर अलग, मुँह बंद, सफ़ेद बैकग्राउंड। इसी को काटकर हाथ-पैर हिलाते हैं।
-3. **बगल वाली इमेज:** चलने और दौड़ने के लिए।
-4. **बड़े पोज़:** खुशी में हाथ ऊपर, हाथ जोड़ना, इशारा करना।
-5. **चेहरे के भाव:** दुखी, गुस्सा, चिंतित, हैरान।
-6. **खाली बैकग्राउंड:** नीचे के हिस्से में खुली ज़मीन, कोई कैरेक्टर नहीं।
-7. **हर जगह के 2 से 4 एंगल:** पीछे से, पास से, नीचे से, दूर से।
-8. **क्लोज़-अप:** ज़रूरी चीज़ें और सुराग।
-9. **प्रॉप और टाइटल की इमेज।**
+1. **Character sheet:** the same character from the front, three-quarter and side. It fixes the face and clothes.
+2. **Rig pose:** standing three-quarter view, arms 20 degrees away from the body, legs apart, mouth closed, white background. This is cut up to move the arms and legs.
+3. **Side view:** for walking and running.
+4. **Big poses:** arms up in joy, folded hands, pointing.
+5. **Expressions:** sad, angry, worried, surprised.
+6. **Empty backgrounds:** open ground in the lower part, no characters.
+7. **2 to 4 angles of every place:** from behind, close, low, far.
+8. **Close-ups:** important things and clues.
+9. **Props and a title image.**
 
-हर तरह की इमेज का आज़माया हुआ पूरा प्रॉम्प्ट `story-kit/script/rig_assets.json` के `styles` में है, और कैरेक्टर शीट का `story-kit/script/chars.json` में।
+A tested prompt for each kind of image is under `styles` in `story-kit/script/rig_assets.json`. The character sheet prompt is in `story-kit/script/chars.json`.
 
-## Codex से
+## With Codex
 
-ChatGPT का Codex ऐप लगाकर लॉग इन कीजिए। फिर `story-kit/scripts/gen_chars.ps1` और `gen_rig_assets.ps1` ऊपर वाली फ़ाइलों से 6-6 इमेज साथ में बनाते हैं (एक इमेज करीब 80 सेकंड)।
+Install ChatGPT's Codex app and sign in. Then `story-kit/scripts/gen_chars.ps1` makes the character sheets and `gen_rig_assets.ps1` makes the rest, 6 at a time, from those files. One image takes about 80 seconds.
 
-## इमेज आने के बाद की जाँच
+## Checks after the images arrive
 
-- सफ़ेद बैकग्राउंड कहीं बचा तो नहीं: हाथ और शरीर के बीच, पहिए के अंदर। `clean_white.py` और `clean_sprite_white.py` इसे हटाते हैं।
-- इमेज में लिखावट न हो। AI की लिखावट अक्सर गलत होती है, इसलिए टेक्स्ट वीडियो में अलग से लगाते हैं।
-- हर इमेज में चेहरा, कपड़े और उँगलियाँ सही हों।
+- No white background left between an arm and the body or inside a wheel. `clean_white.py` and `clean_sprite_white.py` remove it.
+- No writing in the image. AI writing is often wrong, so text is added in the video.
+- The face, clothes and fingers are right in every image.

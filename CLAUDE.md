@@ -65,7 +65,7 @@ Run commands from this folder, after `$py = "tools\.venv\Scripts\python.exe"`. R
 
 ## Recipes
 
-The guides in `docs/` (in Hindi) explain where images, voices and sounds come from and how each kind of video is made. Read `docs/2-images.md` before making images and `docs/4-kahani-video.md` before a story video.
+The guides in `docs/` explain where images, voices and sounds come from and how each kind of video is made. Read `docs/2-images.md` before making images and `docs/4-story-video.md` before a story video.
 
 Read the matching recipe in `skills/` before starting this kind of work.
 
@@ -93,7 +93,7 @@ The usual order for a new video is `auto-cut`, `green-screen` if needed, `audio-
 
 These are starting settings. Change them when I state a preference. If a setting I need says "Not set," ask me instead of guessing.
 
-- **Language:** Talk to me in simple Hindi, including questions and buttons.
+- **Language:** Reply in the language I write in, in simple words, including questions and buttons. Keep the files in this folder in English.
 - **Video types:** Tips and explainers, product videos, Hindi cartoon stories, family shorts.
 - **Platforms:** YouTube Shorts and Reels (9:16, 1080x1920) and regular YouTube (16:9, 1920x1080).
 - **Typical length:** 30 to 60 seconds for a short. Stories can run 25 to 30 minutes.

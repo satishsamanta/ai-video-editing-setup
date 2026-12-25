@@ -1,60 +1,61 @@
-# आवाज़, म्यूज़िक और साउंड कहाँ से लें
+# Where to get voices, music and sounds
 
-## हिंदी AI आवाज़
+## Hindi AI voices
 
-| कहाँ से | कीमत | ध्यान दें |
+| Source | Price | Notes |
 | --- | --- | --- |
-| **edge-tts** (Microsoft की आवाज़ें) | मुफ़्त, key नहीं चाहिए | ज़्यादातर कैरेक्टर इसी से बने |
-| **Sarvam AI** (sarvam.ai) | अपनी API key चाहिए | सूत्रधार की अच्छी हिंदी आवाज़ के लिए आज़माया |
+| **edge-tts** (Microsoft voices) | Free, no key | Used for most characters |
+| **Sarvam AI** (sarvam.ai) | Needs your own API key | Tried for a better Hindi narrator |
 
-edge-tts में हिंदी की 2 आवाज़ें हैं: `hi-IN-MadhurNeural` (आदमी) और `hi-IN-SwaraNeural` (औरत)। अलग कैरेक्टर के लिए pitch और rate बदलते हैं:
+edge-tts has 2 Hindi voices: `hi-IN-MadhurNeural` (male) and `hi-IN-SwaraNeural` (female). Change the pitch and rate for each character:
 
-| कैरेक्टर | आवाज़ | rate | pitch |
+| Character | Voice | rate | pitch |
 | --- | --- | --- | --- |
-| सूत्रधार | Swara | -10% | -5Hz |
-| छोटा लड़का | Madhur | +14% | +28Hz |
-| बड़ा लड़का | Madhur | +2% | +7Hz |
-| भारी आवाज़ वाला आदमी | Madhur | -4% | -8Hz |
-| दादी | Swara | -18% | -15Hz |
+| Narrator | Swara | -10% | -5Hz |
+| Small boy | Madhur | +14% | +28Hz |
+| Older boy | Madhur | +2% | +7Hz |
+| Man with a deep voice | Madhur | -4% | -8Hz |
+| Grandmother | Swara | -18% | -15Hz |
 
-- "Multilingual" या अंग्रेज़ी आवाज़ से हिंदी मत बुलवाइए, उच्चारण गलत आता है।
-- "हा हा हा" मत लिखिए, AI गलत पढ़ता है। "अरे बाप रे!" जैसा लिखिए।
-- हर क्लिप को `transcribe.py` से वापस टेक्स्ट बनाकर जाँचिए कि सही बोला या नहीं।
-- edge-tts एक अनौपचारिक मुफ़्त टूल है। कमाई वाले वीडियो से पहले Microsoft की शर्तें देख लें।
+- Write Hindi dialogue in Devanagari script, because the voices pronounce it best.
+- Don't use "Multilingual" or English voices for Hindi. The pronunciation is wrong.
+- Don't write laughs like "ha ha ha". The voice reads them wrongly. Use a spoken exclamation instead.
+- Turn each clip back into text with `transcribe.py` to check it was said correctly.
+- edge-tts is an unofficial free tool. Check Microsoft's terms before using it in videos that earn money.
 
-## म्यूज़िक और साउंड इफ़ेक्ट
+## Music and sound effects
 
-`tools/audio_search.py` **Openverse** (openverse.org) पर ढूँढता है। खाता या key नहीं चाहिए।
+`tools/audio_search.py` searches **Openverse** (openverse.org). It needs no account or key.
 
-- म्यूज़िक **Jamendo** और Wikimedia Commons से आता है।
-- साउंड इफ़ेक्ट **Freesound** से आते हैं।
-- टूल सिर्फ़ CC0, public domain और CC BY दिखाता है। इनसे कमाई वाला वीडियो बना सकते हैं।
-- **CC BY** में बनाने वाले का नाम वीडियो के विवरण में लिखना ज़रूरी है। `publish_pack.py` यह क्रेडिट खुद निकालता है।
+- Music comes from **Jamendo** and Wikimedia Commons.
+- Sound effects come from **Freesound**.
+- The tool shows only CC0, public domain and CC BY, which allow videos that earn money.
+- **CC BY** needs the creator's name in the video description. `publish_pack.py` collects these credits.
 
 ```powershell
 & $py "tools\audio_search.py" search music "indian flute"
 & $py "tools\audio_search.py" search sfx "whoosh" --max-seconds 3
 ```
 
-अच्छे खोज शब्द: whoosh, magic sparkle, comedy boing, gasp, laugh crowd, crowd ambience, crickets night, birds, sizzle frying, footsteps dirt।
+Good search words: whoosh, magic sparkle, comedy boing, gasp, laugh crowd, crowd ambience, crickets night, birds, sizzle frying, footsteps dirt.
 
-और जगहें: YouTube Studio की Audio Library, Pixabay Music। दोनों मुफ़्त हैं, पर हर ट्रैक की शर्त देख लें।
+Other places: the YouTube Studio Audio Library and Pixabay Music. Both are free, but check the terms of each track.
 
-## स्टॉक वीडियो
+## Stock video
 
-`tools/broll_search.py`: Wikimedia Commons (key नहीं चाहिए) और Pexels (मुफ़्त key चाहिए, `tools\.keys\pexels.txt` में रखें)।
+`tools/broll_search.py` searches Wikimedia Commons (no key) and Pexels (free key, kept in `tools\.keys\pexels.txt`).
 
-## आवाज़ का स्तर
+## Sound levels
 
-- पूरा वीडियो -14 LUFS।
-- म्यूज़िक बोली से करीब 24 dB नीचे, और बोलते समय अपने आप और धीमा।
-- माहौल की आवाज़: दिन में चिड़िया, रात में झींगुर।
+- Whole video: -14 LUFS.
+- Music about 24 dB below the voice, and lower still while someone speaks.
+- Background sound: birds by day, crickets at night.
 
-## अब तक इस्तेमाल हुए म्यूज़िक
+## Music used so far
 
-`py -3.12 setup.py --sounds` नीचे की सारी फ़ाइलें असली साइट से डाउनलोड करता है।
+`py -3.12 setup.py --sounds` downloads every file below from its original site.
 
-| नाम | बनाने वाला | लाइसेंस |
+| Name | Creator | License |
 | --- | --- | --- |
 | [Beautiful Indian Music](https://www.jamendo.com/track/1371452) | CHASMA | CC BY 3.0 |
 | [Childrens Time -FREE MUSIC](https://www.jamendo.com/track/1210823) | ANtarcticbreeze | CC BY 3.0 |
@@ -65,9 +66,9 @@ edge-tts में हिंदी की 2 आवाज़ें हैं: `hi
 | [StaRiverSun](https://www.jamendo.com/track/118257) | KraftiM | CC BY 3.0 |
 | [Swinging Around](https://www.jamendo.com/track/2126278) | Daniel Bautista | CC BY 3.0 |
 
-## अब तक इस्तेमाल हुए साउंड इफ़ेक्ट
+## Sound effects used so far
 
-| नाम | बनाने वाला | लाइसेंस |
+| Name | Creator | License |
 | --- | --- | --- |
 | [48.wav](https://freesound.org/people/adcbicycle/sounds/13900) | adcbicycle | CC0 |
 | [A Step On Dirt.wav](https://freesound.org/people/MATRIXXX_/sounds/370367) | MATRIXXX_ | CC0 |

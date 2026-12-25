@@ -1,7 +1,7 @@
 {
- "title": "कहानी का नाम",
- "tagline": "एक छोटी सीख वाली कहानी",
- "moral_card": "आज की सीख: सच बोलो",
+ "title": "Story Title",
+ "tagline": "A small story with a moral",
+ "moral_card": "Today's lesson: Tell the truth",
  "heights": {
   "boy": 0.85,
   "grandma": 0.86
@@ -18,19 +18,19 @@
    "voice": "hi-IN-MadhurNeural",
    "rate": "+14%",
    "pitch": "+28Hz",
-   "name": "लड़का"
+   "name": "Boy"
   },
   "man": {
    "voice": "hi-IN-MadhurNeural",
    "rate": "-4%",
    "pitch": "-8Hz",
-   "name": "आदमी"
+   "name": "Man"
   },
   "grandma": {
    "voice": "hi-IN-SwaraNeural",
    "rate": "-18%",
    "pitch": "-15Hz",
-   "name": "दादी"
+   "name": "Grandma"
   }
  },
  "sections": [
@@ -46,12 +46,12 @@
       {
        "who": "narrator",
        "focus": "wide",
-       "text": "एक गाँव में एक छोटा लड़का रहता था।"
+       "text": "Ek gaon mein ek chhota ladka rehta tha."
       },
       {
        "who": "boy",
        "focus": "left",
-       "text": "आज मैं सच बोलूँगा!",
+       "text": "Aaj main sach bolunga!",
        "sfx": [
         {
          "name": "chime",
@@ -70,7 +70,7 @@
       {
        "who": "grandma",
        "focus": "right",
-       "text": "शाबाश बेटा, सच की हमेशा जीत होती है।"
+       "text": "Shabash beta, sach ki hamesha jeet hoti hai."
       }
      ]
     }

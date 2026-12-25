@@ -24,7 +24,7 @@ PLAN_RATE = 16000
 HOP = 160  # 10 ms at the plan sample rate
 RENDER_RATE = 48000
 FILLERS = {"um", "umm", "uh", "uhh", "uhm", "er", "erm", "ah", "ahh", "hmm", "hm", "mm", "mmm",
-           "अं", "अम्म", "उम", "उम्म", "हम्म"}
+           "\u0905\u0902", "\u0905\u092e\u094d\u092e", "\u0909\u092e", "\u0909\u092e\u094d\u092e", "\u0939\u092e\u094d\u092e"}
 
 
 def probe(path):
@@ -63,7 +63,7 @@ def find_silences(samples, threshold_below_speech, min_seconds):
 
 
 def clean(word):
-    return re.sub(r"[^\wऀ-ॿ]", "", word).lower()
+    return re.sub(r"[^\w\u0900-\u097f]", "", word).lower()
 
 
 def find_repeats(words, longest=6):

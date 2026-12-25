@@ -1,6 +1,6 @@
 # Setup instructions for Claude
 
-Set up this Windows computer for video editing. Talk to the user in simple Hindi. Leave Smart App Control and other Windows protection on. The user does every sign-in; never type passwords, keys or codes.
+Set up this Windows computer for video editing. Talk to the user in the language they write in, in simple words. Leave Smart App Control and other Windows protection on. The user does every sign-in; never type passwords, keys or codes.
 
 ## 1. Programs
 

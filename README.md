@@ -1,47 +1,53 @@
-# AI वीडियो एडिटिंग सेटअप
+# AI Video Editing Setup
 
-Claude से वीडियो बनवाने का पूरा सेटअप: सॉफ्टवेयर, टूल, एडिटिंग की रेसिपी, और इमेज, आवाज़ और म्यूज़िक कहाँ से लेना है। इससे ये वीडियो बनते हैं:
+A complete setup for making videos with Claude: the software, the tools, the editing recipes, and where to get images, voices and music. It makes:
 
-- हिंदी कार्टून कहानी (गाँव की कहानी, सीख वाली कहानी)
-- 30 से 60 सेकंड के Shorts और Reels
-- फ़ोटो और गाने वाले वीडियो
-- 3D कार्टून (Blender)
+- Hindi cartoon stories (village stories, moral stories)
+- 30 to 60 second Shorts and Reels
+- Photo and lyric videos
+- 3D cartoons (Blender)
 
-## नए कंप्यूटर पर कैसे लगाएँ (Windows)
+## Install on a new computer (Windows)
 
-1. **Claude ऐप** लगाकर लॉग इन कीजिए।
-2. यह पूरा फ़ोल्डर कंप्यूटर पर रखिए, जैसे `D:\video editing`।
-3. Claude ऐप के **Code** टैब में यह फ़ोल्डर खोलिए और लिखिए:
+1. Install the **Claude app** and sign in.
+2. Put this folder on the computer, for example as `D:\video editing`.
+3. Open the folder in the **Code** tab of the Claude app and send:
 
-   > SETUP.md पढ़ो और इस कंप्यूटर पर वीडियो एडिटिंग का पूरा सेटअप कर दो। मुझसे सरल हिंदी में बात करना।
+   > Read SETUP.md and do the full video editing setup on this computer.
 
-बाकी काम Claude करेगा। करीब 5 GB खाली जगह चाहिए।
+Claude does the rest. You need about 5 GB of free space.
 
-## सेटअप के बाद क्या बोलें
+If the folder isn't on the computer yet, open any empty folder in the Code tab and send:
 
-- "raw-videos में मेरी वीडियो है, इसका 45 सेकंड का Short बना दो।"
-- "एक नई हिंदी कार्टून कहानी बनाते हैं। पहले कहानी लिखकर दिखाओ।"
-- "इस लंबी वीडियो में से 5 अच्छे क्लिप काट दो।"
+> Install Git, clone https://github.com/satishsamanta/ai-video-editing-setup into `D:\video editing` (or `C:\video editing` if there is no D: drive), then read its SETUP.md and do the full setup.
 
-## गाइड
+## What to ask for after setup
 
-| फ़ाइल | इसमें क्या है |
+- "My video is in raw-videos. Make a 45 second Short from it."
+- "Let's make a new Hindi cartoon story. Write the story first and show it to me."
+- "Cut 5 good clips from this long video."
+
+Write in any language. Claude replies in yours.
+
+## Guides
+
+| File | What it covers |
 | --- | --- |
-| [docs/1-software.md](docs/1-software.md) | कौन-सा सॉफ्टवेयर और टूल किस काम का है |
-| [docs/2-images.md](docs/2-images.md) | इमेज कहाँ से और कैसे बनवाएँ, तैयार प्रॉम्प्ट के साथ |
-| [docs/3-audio.md](docs/3-audio.md) | आवाज़, म्यूज़िक और साउंड इफ़ेक्ट कहाँ से लें |
-| [docs/4-kahani-video.md](docs/4-kahani-video.md) | कार्टून कहानी बनाने का पूरा तरीका और गलतियाँ जिनसे बचना है |
-| [docs/5-shorts.md](docs/5-shorts.md) | Shorts, Reels, फ़ोटो और गाने वाले वीडियो |
-| [docs/6-3d-blender.md](docs/6-3d-blender.md) | 3D कार्टून का तरीका |
+| [docs/1-software.md](docs/1-software.md) | What each program and tool does |
+| [docs/2-images.md](docs/2-images.md) | Where and how to generate images, with ready prompts |
+| [docs/3-audio.md](docs/3-audio.md) | Where to get voices, music and sound effects |
+| [docs/4-story-video.md](docs/4-story-video.md) | How a cartoon story is made, and the mistakes to avoid |
+| [docs/5-shorts.md](docs/5-shorts.md) | Shorts, Reels, photo and lyric videos |
+| [docs/6-3d-blender.md](docs/6-3d-blender.md) | The 3D cartoon workflow |
 
-`CLAUDE.md` में एडिटिंग की पसंद लिखी है। उसे अपने हिसाब से बदल लीजिए। अपना ब्रांड `brand-kit/brand.md` में भरिए।
+`CLAUDE.md` holds the editing preferences. Change them to suit you, and fill in your brand in `brand-kit/brand.md`.
 
-## इसमें क्या नहीं है
+## What isn't included
 
-कोई वीडियो, कैरेक्टर, गाना, पासवर्ड या API key नहीं है। आपकी फ़ुटेज और प्रोजेक्ट वाले फ़ोल्डर Git में नहीं जाते।
+There are no videos, characters, songs, passwords or API keys. Your footage and project folders stay out of Git.
 
-## लाइसेंस
+## License
 
-यह पैकेज [MIT लाइसेंस](LICENSE) पर है: इसे मुफ़्त में इस्तेमाल कर सकते हैं, बदल सकते हैं और बाँट सकते हैं।
+This package is under the [MIT License](LICENSE): you can use, change and share it for free.
 
-दूसरों के सॉफ्टवेयर और साउंड पर उनके अपने लाइसेंस लागू हैं। Remotion बड़ी कंपनियों के लिए मुफ़्त नहीं है ([शर्तें](https://remotion.dev/license)), और `tools/remotion-starter-src/` व `tools/hyperframes-starter/` उनके शुरुआती टेम्पलेट से बने हैं। CC BY वाले म्यूज़िक और साउंड में बनाने वाले का नाम देना ज़रूरी है।
+Other people's software and sounds keep their own licenses. Remotion is not free for larger companies ([terms](https://remotion.dev/license)), and `tools/remotion-starter-src/` and `tools/hyperframes-starter/` come from their starter templates. Music and sounds under CC BY need a credit to their creator.

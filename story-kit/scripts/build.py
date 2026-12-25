@@ -28,7 +28,7 @@ UNTIL = os.environ.get("UNTIL")  # last scene id to include (preview)
 
 TITLE_DUR = 4.2
 END_HOLD = 2.2
-MORAL_DUR, ENDCARD_DUR = 6.0, 5.6  # full film only: "आज की सीख" card + Like/Subscribe/Share end card (anim/src/Outro.tsx)
+MORAL_DUR, ENDCARD_DUR = 6.0, 5.6  # full film only: moral card + Like/Subscribe/Share end card (anim/src/Outro.tsx)
 
 sounds = json.loads((PROJ / "script" / "sounds.json").read_text(encoding="utf-8"))
 SFX_FILES = {k: SFX / v["file"] for k, v in sounds["sfx"].items()}

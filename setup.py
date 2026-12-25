@@ -154,7 +154,7 @@ def check():
         for wait in (0, 3, 6):  # the free voice service sometimes answers with nothing
             time.sleep(wait)
             ok, out = quiet([VENV_PY, "-m", "edge_tts", "--voice", "hi-IN-MadhurNeural",
-                             "--text", "एक गाँव में एक छोटा लड़का रहता था।", "--write-media", voice])
+                             "--text", "Namaste, yeh awaaz ka ek chhota sa test hai.", "--write-media", voice])
             if ok:
                 break
         add("Hindi AI voice", ok and voice.stat().st_size > 1000, out[-200:])

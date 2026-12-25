@@ -1,21 +1,21 @@
-# 3D कार्टून (Blender)
+# 3D cartoons (Blender)
 
-15 सेकंड का टेस्ट इस तरीके से अच्छा बना था। कहानी की लंबी वीडियो अभी इससे नहीं बनी है। Blender लगाने के लिए: `py -3.12 setup.py --blender`
+A 15 second test came out well this way. No long story has been made with it yet. To install Blender: `py -3.12 setup.py --blender`
 
-## जो तरीका चला
+## What worked
 
-1. **इमेज:** Meta AI से Pixar जैसी इमेज, सब एक ही स्टाइल में। कैरेक्टर T-pose में, चीज़ें सफ़ेद बैकग्राउंड पर।
-2. **इमेज से 3D:** Hugging Face का मुफ़्त `microsoft/TRELLIS.2` पेज, जिससे GLB मॉडल मिलता है। लॉग इन करके रोज़ करीब 2 मॉडल बनते हैं। एक बार में एक ही चलाएँ।
-3. **हड्डियाँ और चाल:** Adobe Mixamo (मुफ़्त, Adobe लॉग इन) से चलना, रुकना, इशारे।
-4. **सीन:** पीछे Meta AI की बनी चौड़ी पेंटिंग, आगे 3D ज़मीन और चीज़ें। जिस चीज़ का मॉडल नहीं, उसकी कटी हुई इमेज खड़ी कर दें।
-5. **रेंडर:** EEVEE, raytracing बंद। बिना ग्राफ़िक्स कार्ड के 1080p पर करीब 6 सेकंड प्रति फ़्रेम।
-6. **शॉट:** 15 सेकंड में 6 कैमरा कट। डायलॉग कंधे के पीछे से, ताकि होंठ मिलाने की ज़रूरत न पड़े।
+1. **Images:** Pixar-like images from Meta AI, all in one style. The character in a T-pose, objects on a white background.
+2. **Image to 3D:** the free `microsoft/TRELLIS.2` page on Hugging Face, which gives a GLB model. Signed in, it makes about 2 models a day. Run one at a time.
+3. **Skeleton and movement:** Adobe Mixamo (free, Adobe sign-in) for walking, stopping and gestures.
+4. **Scene:** a wide Meta AI painting at the back, 3D ground and objects in front. Where there is no model, stand up a cut-out image.
+5. **Render:** EEVEE with raytracing off. About 6 seconds per frame at 1080p without a graphics card.
+6. **Shots:** 6 camera cuts in 15 seconds. Dialogue is filmed over the shoulder, so no lip sync is needed.
 
-## जो नहीं चला
+## What didn't work
 
-- गोले और डिब्बों से बना कैरेक्टर: बहुत सस्ता दिखता है।
-- असली जैसे Poly Haven पेड़ के साथ कार्टून कैरेक्टर: मेल नहीं खाते। हज़ारों घास लगाने पर एक फ़्रेम में 10 मिनट लगे।
-- Meshy: मॉडल अच्छा बना, पर डाउनलोड के लिए पैसे वाला प्लान चाहिए।
-- Mixamo में चेहरे की चाल नहीं होती।
+- A character built from spheres and boxes: it looks very cheap.
+- Realistic Poly Haven trees with a cartoon character: they don't match. With thousands of grass clumps, one frame took 10 minutes.
+- Meshy: the model was good, but downloading it needs a paid plan.
+- Mixamo has no face animation.
 
-पहले एक फ़्रेम दिखाएँ, फिर 10 से 15 सेकंड, फिर पूरा।
+Show one frame first, then 10 to 15 seconds, then the whole video.
