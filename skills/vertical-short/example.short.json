@@ -1,0 +1,57 @@
+{
+  "duration": 20,
+  "video": "assets/speaker.mp4",
+  "audio": "assets/mix.m4a",
+  "colors": { "accent": "#E8C37A", "mint": "#2EF2B0", "green": "#3CF03C" },
+  "segments": [
+    { "t": 0, "layout": "split" },
+    { "t": 1.5, "layout": "split" },
+    { "t": 3, "layout": "split" },
+    { "t": 4.5, "layout": "face", "x": 560 },
+    { "t": 5.5, "layout": "split" },
+    { "t": 7, "layout": "full", "ui": true },
+    { "t": 8.5, "layout": "split" },
+    { "t": 10, "layout": "full" },
+    { "t": 11.5, "layout": "full" },
+    { "t": 13, "layout": "full", "ui": true },
+    { "t": 14.5, "layout": "split" },
+    { "t": 16, "layout": "split" },
+    { "t": 17.5, "layout": "split" },
+    { "t": 19, "layout": "split" }
+  ],
+  "panels": [
+    { "type": "wordmark", "start": 0, "text": "YOUR BRAND *24*" },
+    { "type": "growth", "start": 1.5, "label": "ONLINE GROWTH", "sticker_at": 2.5 },
+    { "type": "bars", "start": 3 },
+    { "type": "tiles", "start": 5.5, "items": [
+      { "label": "WEBSITES", "at": 5.5 }, { "label": "APPS", "at": 5.8 }, { "label": "SEO", "at": 6.1 }, { "label": "ADS", "at": 6.4 }
+    ] },
+    { "type": "code", "start": 7, "title": "solutions.config", "lines": [
+      { "key": "website", "value": "\"custom\"" }, { "key": "apps", "value": "[\"android\", \"ios\"]" }
+    ] },
+    { "type": "table", "start": 8.5, "title": "product_catalog", "rows": [
+      { "left": "Blue Mug", "right": "listed" }, { "left": "Desk Lamp", "right": "listed" }, { "left": "Wall Clock", "right": "listed" }
+    ] },
+    { "type": "pills", "start": 10, "items": [
+      { "label": "TECHNOLOGY", "at": 10 }, { "label": "STRATEGY", "at": 10.5 }, { "label": "EXPERTISE", "at": 11 }
+    ] },
+    { "type": "hub", "start": 11.5, "center": "YOUR CATALOG", "nodes": [
+      { "label": "Amazon", "at": 11.6 }, { "label": "eBay", "at": 12 }, { "label": "Etsy", "at": 12.4 }
+    ] },
+    { "type": "search", "start": 13, "query": "handmade mugs online", "results": [
+      { "title": "Your Store", "url": "example.com" }, { "title": "Another Result", "url": "example.org" }
+    ] },
+    { "type": "stat", "start": 14.5, "value": "*3X*", "label": "MORE ORDERS" },
+    { "type": "image", "start": 16, "src": "assets/picture.png" },
+    { "type": "hub", "start": 17.5, "center": "BRAND", "nodes": [
+      { "label": "Web", "at": 17.6 }, { "label": "App", "at": 18 }
+    ] },
+    { "type": "html", "start": 19, "html": "<div class=\"ctr\" style=\"top:0;height:960px\"><div id=\"cu\" class=\"word\" style=\"color:#fff\">CUSTOM</div></div>", "js": ["tl.fromTo(\"#cu\",{opacity:0},{opacity:1,duration:.2},19);"] }
+  ],
+  "captions": [
+    [0.1, "DO YOU OWN"], [0.8, "A *SMALL BRAND*"], [1.5, "!GROW! ONLINE"], [3, "BUILD AND !SCALE!"],
+    [4.5, "WE *HELP*"], [5.5, "*FOUR* SERVICES"], [7, "CUSTOM *SETUP*"], [8.5, "YOUR *CATALOG*"],
+    [10, "THREE PILLARS"], [11.5, "EVERY *MARKET*"], [13, "GET ~found~"], [14.5, "MORE !ORDERS!"],
+    [16, "REAL *WORK*"], [17.5, "ONE|*BRAND*"], [19, "THANK YOU"]
+  ]
+}

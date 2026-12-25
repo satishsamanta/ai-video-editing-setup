@@ -1,0 +1,80 @@
+{
+ "title": "कहानी का नाम",
+ "tagline": "एक छोटी सीख वाली कहानी",
+ "moral_card": "आज की सीख: सच बोलो",
+ "heights": {
+  "boy": 0.85,
+  "grandma": 0.86
+ },
+ "step_volume": {},
+ "voices": {
+  "narrator": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "-10%",
+   "pitch": "-5Hz",
+   "name": ""
+  },
+  "boy": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+14%",
+   "pitch": "+28Hz",
+   "name": "लड़का"
+  },
+  "man": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-4%",
+   "pitch": "-8Hz",
+   "name": "आदमी"
+  },
+  "grandma": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "-18%",
+   "pitch": "-15Hz",
+   "name": "दादी"
+  }
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "scenes": [
+    {
+     "id": "s1a",
+     "plate": "bg_village",
+     "ambience": "day",
+     "title_after": true,
+     "lines": [
+      {
+       "who": "narrator",
+       "focus": "wide",
+       "text": "एक गाँव में एक छोटा लड़का रहता था।"
+      },
+      {
+       "who": "boy",
+       "focus": "left",
+       "text": "आज मैं सच बोलूँगा!",
+       "sfx": [
+        {
+         "name": "chime",
+         "after": 0.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1b",
+     "plate": "bg_village",
+     "ambience": "evening",
+     "music": "mystery",
+     "lines": [
+      {
+       "who": "grandma",
+       "focus": "right",
+       "text": "शाबाश बेटा, सच की हमेशा जीत होती है।"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

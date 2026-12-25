@@ -1,0 +1,70 @@
+{
+ "music": {
+  "main": "stariversun_faaaa6d1.mp3",
+  "mystery": "mystery-coat_1c603a66.mp3"
+ },
+ "sfx": {
+  "whoosh": {
+   "file": "digital-whoosh-soft-wav_70ebf580.mp3",
+   "volume": 0.4
+  },
+  "chime": {
+   "file": "gleam-glow-sfx-chime-wav_04542d8c.mp3",
+   "volume": 0.3
+  },
+  "laugh": {
+   "file": "small-crowd-laughing_d97d553e.mp3",
+   "volume": 0.32
+  },
+  "gasp": {
+   "file": "gasp-4-wav_0b3e9906.mp3",
+   "volume": 0.5
+  },
+  "dig": {
+   "file": "shovel-wav_f6018169.mp3",
+   "volume": 0.45
+  },
+  "clatter": {
+   "file": "pots-and-pans-clatter-1_084974c7.mp3",
+   "volume": 0.5
+  },
+  "sting": {
+   "file": "scary-piano-high-hit_4063ae38.mp3",
+   "volume": 0.5
+  },
+  "hit": {
+   "file": "sfx-thrilling-build-up-and-hit-4-made-at-paradise-air-wav_9199161c.mp3",
+   "volume": 0.42
+  },
+  "step": {
+   "file": "dirt-gravel-footstep-1_507d3d6c.mp3",
+   "volume": 0.35
+  },
+  "footsteps": {
+   "file": "dirt-gravel-footstep-1_507d3d6c.mp3",
+   "volume": 0.35
+  }
+ },
+ "ambience": {
+  "day": {
+   "file": "birds-1-wav_412cac06.mp3",
+   "volume": 0.22
+  },
+  "evening": {
+   "file": "birds-1-wav_412cac06.mp3",
+   "volume": 0.12
+  },
+  "indoor": {
+   "file": "birds-1-wav_412cac06.mp3",
+   "volume": 0.08
+  },
+  "night": {
+   "file": "crickets-night-short-nice-some-skyline-montreal-canada-flac_44525949.mp3",
+   "volume": 0.45
+  },
+  "crowd": {
+   "file": "crowd-ambience_a778a998.mp3",
+   "volume": 0.2
+  }
+ }
+}

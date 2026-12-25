@@ -1,0 +1,59 @@
+{
+ "styles": {
+  "rig": "2D Indian cartoon character in the exact drawing style of the attached character sheet: clean bold black outlines, flat cel shading with soft gradients, bright saturated colours. Portrait image 1024x1536. ONE character only, full body from head to feet, centred, filling about 85 percent of the image height, standing straight in a puppet rig pose: three-quarter view turned toward the viewer's RIGHT, BOTH arms hanging down and angled about 20 degrees away from the body so that there is a clear gap of background between each arm and the torso (arms must not touch or overlap the body), hands open and relaxed, feet slightly apart with a gap between the legs, neutral friendly expression, MOUTH CLOSED, eyes open. Background: completely flat plain pure white (#FFFFFF), no floor, no shadow, no other objects, no text.",
+  "plate": "2D Indian cartoon background painting in the exact drawing style of the attached reference image: clean bold outlines, flat cel shading with soft gradients, bright saturated colours, detailed painted background like a Hindi kahani YouTube cartoon. Landscape 1536x1024. This is an EMPTY background plate for animation: NO main characters in the foreground, the lower-middle area is open flat ground where characters will be placed later. Eye-level camera, ground clearly visible in the bottom 35 percent. No text, no letters, no logos, no watermark.",
+  "prop": "2D Indian cartoon prop in the exact drawing style of the attached reference image: clean bold black outlines, flat cel shading, bright saturated colours. ONE object only, centred, on a completely flat plain pure white (#FFFFFF) background, no shadow, no floor, no text.",
+  "side": "2D Indian cartoon character in the exact drawing style of the attached images: clean bold black outlines, flat cel shading with soft gradients, bright saturated colours. Portrait image 1024x1536. ONE character only. STRICT SIDE VIEW (profile) of the character from the attached images, turned so the character faces the RIGHT edge of the image (nose pointing right, we see only one eye). Full body from head to feet, centred, filling about 85 percent of the image height, standing upright as a cutout animation rig: the near leg (closest to the viewer) steps a little forward and the far leg a little back, both legs straight, with a clear gap of background between the two feet; the near arm hangs down at the side of the body, very slightly forward, elbow very slightly bent, open relaxed hand with the hand clearly drawn; the far arm is hidden behind the body. Clothes, colours, hair and face exactly the same as in the attached images, only seen from the side. Neutral friendly expression, MOUTH CLOSED, eye open. Background: completely flat plain pure white (#FFFFFF), no floor, no shadow, no other objects, no text.",
+  "pose": "2D Indian cartoon character in the exact drawing style of the attached images: clean bold black outlines, flat cel shading with soft gradients, bright saturated colours. Portrait image 1024x1536. ONE character only. Redraw the SAME character as in the FIRST attached image in the SAME three-quarter view turned toward the viewer's RIGHT, with the SAME size, the SAME position in the frame and the SAME proportions: the head must be at exactly the same place, the same size and upright, the legs and feet at the same place. Full body from head to feet. Only the arms and hands change, into this pose: {pose} Hands clearly drawn with five fingers, arms well separated from the head. Same clothes, colours and face as the first image, MOUTH CLOSED. Background: completely flat plain pure white (#FFFFFF), no floor, no shadow, no other objects, no text.",
+  "expr": "2D Indian cartoon character in the exact drawing style of the attached images: clean bold black outlines, flat cel shading with soft gradients, bright saturated colours. Portrait image 1024x1536. ONE character only. Redraw the SAME character as in the FIRST attached image, IDENTICAL in every way (same pose, same size, same position in the frame, same arms, same clothes, same head angle and position) and change ONLY the facial expression to: {expr} Show the emotion clearly with the eyebrows and the eyes. MOUTH CLOSED, lips together. Background: completely flat plain pure white (#FFFFFF), no floor, no shadow, no other objects, no text.",
+  "back": "2D Indian cartoon character in the exact drawing style of the attached images: clean bold black outlines, flat cel shading with soft gradients, bright saturated colours. Portrait image 1024x1536. ONE character only. STRICT BACK VIEW: we see the character from BEHIND, walking away from the viewer into the scene, one leg a little forward, arms hanging at the sides. Full body from head to feet, centred, filling about 85 percent of the image height. Same clothes, colours, hair and build as the attached sheet. Background: completely flat plain pure white (#FFFFFF), no floor, no shadow, no other objects, no text.",
+  "closeup": "2D Indian cartoon character in the exact drawing style of the attached images: clean bold black outlines, flat cel shading with soft gradients, bright saturated colours. Portrait image 1024x1536. CLOSE-UP reaction shot: head and shoulders of ONE character filling most of the image, three-quarter view turned toward the viewer's RIGHT, face exactly as in the attached sheet. Expression: {expr} Background: completely flat plain pure white (#FFFFFF), no text."
+ },
+ "items": {
+  "rig_boy": {
+   "style": "rig",
+   "refs": [
+    "images/chars/boy.png"
+   ],
+   "prompt": "Character: the boy, exactly as in the sheet."
+  },
+  "side_boy": {
+   "style": "side",
+   "refs": [
+    "images/chars/boy.png",
+    "anim/src_images/rig_boy.png"
+   ],
+   "prompt": "Character: the boy."
+  },
+  "pose_boy_cheer": {
+   "style": "pose",
+   "pose": "both arms raised high in joy.",
+   "refs": [
+    "anim/src_images/rig_boy.png"
+   ],
+   "prompt": "Character: the boy."
+  },
+  "head_boy_sad": {
+   "style": "expr",
+   "expr": "sad, eyebrows up in the middle.",
+   "refs": [
+    "anim/src_images/rig_boy.png"
+   ],
+   "prompt": "Character: the boy."
+  },
+  "bg_village": {
+   "style": "plate",
+   "refs": [
+    "images/style_ref.png"
+   ],
+   "prompt": "Scene: a sunny village lane with mud houses and a big tree."
+  },
+  "title_art": {
+   "style": "plate",
+   "refs": [
+    "images/style_ref.png"
+   ],
+   "prompt": "Scene: the same village at sunrise, open sky at the top for the title."
+  }
+ }
+}

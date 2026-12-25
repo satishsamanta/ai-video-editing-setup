@@ -1,0 +1,27 @@
+# Private or heavy things never go into this repository
+projects/
+raw-videos/
+exports/
+references/
+inspirations/
+assets/
+tools/.venv/
+tools/.cache/
+tools/.keys/
+tools/models/
+tools/blender/
+tools/remotion-starter/
+node_modules/
+__pycache__/
+.hyperframes/
+.env
+*.mp4
+*.mov
+*.wav
+*.mp3
+# Official skills: setup.py downloads them
+.claude/skills/*
+!.claude/skills/style-*
+.claude/skills/style-sampling/
+.claude/settings.local.json
+.agents/

@@ -1,0 +1,8 @@
+{
+ "ref": "images/style_ref.png",
+ "style": "Style: 2D Indian cartoon story animation, in the exact drawing style of the attached reference sheet (clean bold outlines, flat cel shading with soft gradients, bright saturated daylight colours), like a Hindi kahani YouTube cartoon. A DIFFERENT, NEW character (do not copy the reference character's face or clothes). No text, no logos, no watermark. Content: a character reference sheet on a plain white background showing the SAME character three times: front view, three-quarter view, and side view, full body, standing.",
+ "chars": {
+  "boy": "Character: a cheerful 10-year-old village boy, short black hair, yellow T-shirt, blue shorts, sandals.",
+  "grandma": "Character: a kind 70-year-old grandmother, white hair in a bun, round glasses, green saree."
+ }
+}
